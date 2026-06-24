@@ -12,3 +12,6 @@ DB_PASSWORD = usbw
 DB_NAME = sistema_trocas 
 
 JWT_SECRET = 'cr7'
+
+
+https://docs.google.com/document/d/1d8aGC1IsMBNhn67rLfxDhdHNkV7sDe06tpqnMrvpWHQ/edit?usp=sharing
